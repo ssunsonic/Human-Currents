@@ -1,0 +1,298 @@
+[
+  {
+    "id": "vnm-usa-war-refugee-family",
+    "origin_iso3": "VNM",
+    "destination_iso3": "USA",
+    "title": "Vietnamese migration to the United States",
+    "period_start": 1975,
+    "period_end": 2024,
+    "movement_type": "Refugee resettlement, family reunification, and diaspora migration",
+    "summary": "Vietnamese migration to the United States accelerated after the end of the Vietnam War, beginning with large refugee evacuations and later continuing through resettlement, family reunification, and diaspora networks. Over time, the corridor shifted from emergency humanitarian movement toward family-based migration, education, business, and professional mobility.",
+    "drivers": [
+      "postwar displacement",
+      "refugee resettlement",
+      "family reunification",
+      "diaspora networks",
+      "education and professional mobility"
+    ],
+    "policy_turning_points": [
+      "1975 fall of Saigon and refugee evacuation",
+      "1980 Refugee Act",
+      "Orderly Departure Program",
+      "family reunification pathways"
+    ],
+    "sources": [
+      "Migration Policy Institute Vietnamese immigrants profile",
+      "U.S. Office of Refugee Resettlement historical materials",
+      "UN DESA International Migrant Stock 2024"
+    ],
+    "confidence_score": 0.94
+  },
+  {
+    "id": "mar-esp-labor-proximity-eu-border",
+    "origin_iso3": "MAR",
+    "destination_iso3": "ESP",
+    "title": "Moroccan migration to Spain",
+    "period_start": 1975,
+    "period_end": 2024,
+    "movement_type": "Labor, family, proximity, and border-regime migration",
+    "summary": "Moroccan migration to Spain grew as Spain became a major immigration destination after democratization and economic expansion. The corridor is shaped by geographic proximity, agricultural and service-sector labor demand, family networks, colonial-era links around Ceuta and Melilla, and Spain and EU border policy.",
+    "drivers": [
+      "geographic proximity",
+      "agricultural and service-sector labor demand",
+      "family networks",
+      "Spain's late-20th-century economic growth",
+      "cross-Mediterranean mobility"
+    ],
+    "policy_turning_points": [
+      "post-1975 Spanish democratization and economic opening",
+      "Spain's 1986 entry into the European Community",
+      "2000s regularization and labor-market policies",
+      "EU external border cooperation with Morocco"
+    ],
+    "sources": [
+      "Migration Policy Institute Morocco migration profile",
+      "Migration Policy Institute Spain immigration system profile",
+      "UN DESA International Migrant Stock 2024"
+    ],
+    "confidence_score": 0.86
+  },
+  {
+    "id": "afg-irn-protracted-refugee-labor",
+    "origin_iso3": "AFG",
+    "destination_iso3": "IRN",
+    "title": "Afghan displacement and migration to Iran",
+    "period_start": 1979,
+    "period_end": 2024,
+    "movement_type": "Protracted refugee, labor, and return migration",
+    "summary": "Afghan migration to Iran is one of the world's most protracted displacement corridors. It grew after the Soviet invasion of Afghanistan and continued through civil war, Taliban rule, economic collapse, drought, and insecurity. Iran has hosted Afghan refugees and migrants for decades, while recent policy pressure and economic strain have also produced large-scale returns.",
+    "drivers": [
+      "war and insecurity",
+      "proximity and shared regional ties",
+      "urban work opportunities",
+      "protracted refugee protection",
+      "economic collapse and humanitarian stress in Afghanistan"
+    ],
+    "policy_turning_points": [
+      "1979 Soviet invasion of Afghanistan",
+      "1990s Afghan civil war and Taliban rule",
+      "2001 U.S.-led intervention and refugee-return programs",
+      "2021 Taliban takeover",
+      "post-2023 return and deportation pressures"
+    ],
+    "sources": [
+      "UNHCR Iran country page",
+      "UNHCR Afghanistan situation portal",
+      "Migration Policy Institute Afghan refugees in Iran profile",
+      "UN DESA International Migrant Stock 2024"
+    ],
+    "confidence_score": 0.95
+  },
+  {
+    "id": "ven-col-crisis-regularization",
+    "origin_iso3": "VEN",
+    "destination_iso3": "COL",
+    "title": "Venezuelan migration and displacement to Colombia",
+    "period_start": 2014,
+    "period_end": 2024,
+    "movement_type": "Economic crisis, forced displacement, regularization, and regional mobility",
+    "summary": "Venezuelan movement to Colombia surged during Venezuela's economic, political, and humanitarian crisis. Colombia became the largest host because of proximity, shared border communities, family ties, and labor-market access. The route is notable for Colombia's large-scale regularization efforts, including temporary protection measures for Venezuelans.",
+    "drivers": [
+      "economic collapse",
+      "political instability",
+      "food and medicine shortages",
+      "border proximity",
+      "family and labor-market networks"
+    ],
+    "policy_turning_points": [
+      "2014 onward acceleration of Venezuelan outmigration",
+      "2019 regional coordination through the Quito Process",
+      "2021 Colombia Temporary Protection Status for Venezuelans",
+      "ongoing regularization and integration programs"
+    ],
+    "sources": [
+      "R4V Inter-Agency Coordination Platform",
+      "IOM and UNHCR Colombia temporary protection announcement",
+      "Migration Policy Institute Venezuelan migration reports",
+      "UN DESA International Migrant Stock 2024"
+    ],
+    "confidence_score": 0.95
+  },
+  {
+    "id": "mmr-bgd-rohingya-displacement",
+    "origin_iso3": "MMR",
+    "destination_iso3": "BGD",
+    "title": "Rohingya displacement from Myanmar to Bangladesh",
+    "period_start": 1978,
+    "period_end": 2024,
+    "movement_type": "Forced displacement and statelessness",
+    "summary": "Rohingya displacement from Myanmar to Bangladesh reflects decades of persecution, statelessness, military violence, and restricted rights in Myanmar's Rakhine State. The largest recent movement occurred in 2017, when hundreds of thousands fled to Bangladesh, where Cox's Bazar became the center of one of the world's largest refugee settlements.",
+    "drivers": [
+      "persecution and statelessness",
+      "military violence",
+      "restricted citizenship and rights",
+      "border proximity",
+      "search for protection"
+    ],
+    "policy_turning_points": [
+      "1978 and 1990s Rohingya displacement waves",
+      "1982 Myanmar citizenship law",
+      "August 2017 military crackdown in Rakhine State",
+      "ongoing repatriation deadlock"
+    ],
+    "sources": [
+      "UNHCR Rohingya Emergency",
+      "USA for UNHCR Rohingya crisis explainer",
+      "UN DESA International Migrant Stock 2024"
+    ],
+    "confidence_score": 0.96
+  },
+  {
+    "id": "cub-usa-revolution-exile-family",
+    "origin_iso3": "CUB",
+    "destination_iso3": "USA",
+    "title": "Cuban migration to the United States",
+    "period_start": 1959,
+    "period_end": 2024,
+    "movement_type": "Political exile, family migration, humanitarian parole, and economic migration",
+    "summary": "Cuban migration to the United States grew after the Cuban Revolution and has moved through several major waves, including political exile, family reunification, boatlift and maritime migration, and more recent large-scale departures tied to economic hardship and policy shifts. The route is shaped by geography, Florida-based diaspora networks, and distinctive U.S. immigration treatment of Cubans.",
+    "drivers": [
+      "political exile",
+      "economic hardship",
+      "family reunification",
+      "diaspora networks in Florida",
+      "special U.S. policy treatment"
+    ],
+    "policy_turning_points": [
+      "1959 Cuban Revolution",
+      "1980 Mariel boatlift",
+      "1994 balsero crisis",
+      "1995 wet foot, dry foot policy framework",
+      "2017 end of wet foot, dry foot"
+    ],
+    "sources": [
+      "Migration Policy Institute Cuban migration profile",
+      "Migration Policy Institute Cuba country resource",
+      "UN DESA International Migrant Stock 2024"
+    ],
+    "confidence_score": 0.91
+  },
+  {
+    "id": "hti-usa-tps-family-crisis",
+    "origin_iso3": "HTI",
+    "destination_iso3": "USA",
+    "title": "Haitian migration to the United States",
+    "period_start": 1960,
+    "period_end": 2024,
+    "movement_type": "Political, family, humanitarian, and crisis-driven migration",
+    "summary": "Haitian migration to the United States has been shaped by dictatorship, political instability, economic hardship, natural disasters, family networks, and humanitarian protection. The corridor includes asylum seekers, family-sponsored migrants, maritime migration, and people protected under Temporary Protected Status after major crises.",
+    "drivers": [
+      "political instability",
+      "economic hardship",
+      "natural disasters",
+      "family networks",
+      "humanitarian protection"
+    ],
+    "policy_turning_points": [
+      "Duvalier-era political repression",
+      "1990s asylum and interdiction policy debates",
+      "2010 Haiti earthquake",
+      "Temporary Protected Status designations and redesignations"
+    ],
+    "sources": [
+      "Migration Policy Institute Haitian immigrants profile",
+      "U.S. Citizenship and Immigration Services TPS Haiti materials",
+      "UN DESA International Migrant Stock 2024"
+    ],
+    "confidence_score": 0.86
+  },
+  {
+    "id": "idn-mys-labor-domestic-plantation",
+    "origin_iso3": "IDN",
+    "destination_iso3": "MYS",
+    "title": "Indonesian labor migration to Malaysia",
+    "period_start": 1970,
+    "period_end": 2024,
+    "movement_type": "Labor, domestic work, plantation, and construction migration",
+    "summary": "Indonesian migration to Malaysia is a major Southeast Asian labor corridor shaped by proximity, wage differences, shared cultural and linguistic ties, and demand for workers in domestic work, plantations, construction, manufacturing, and services. Recruitment systems, informality, remittances, and worker protection have been central policy issues.",
+    "drivers": [
+      "wage differences",
+      "geographic and cultural proximity",
+      "domestic work demand",
+      "plantation and construction labor demand",
+      "remittances"
+    ],
+    "policy_turning_points": [
+      "post-1970s Malaysian labor demand expansion",
+      "bilateral labor agreements and recruitment regulation",
+      "domestic worker protection debates",
+      "COVID-era border and labor-market disruption"
+    ],
+    "sources": [
+      "World Bank Malaysia–Indonesia remittance corridor report",
+      "ILO Indonesia–Malaysia recruitment corridor research",
+      "academic migration-industry research on Indonesia–Malaysia",
+      "UN DESA International Migrant Stock 2024"
+    ],
+    "confidence_score": 0.85
+  },
+  {
+    "id": "rus-deu-aussiedler-postsoviet",
+    "origin_iso3": "RUS",
+    "destination_iso3": "DEU",
+    "title": "Migration from Russia to Germany",
+    "period_start": 1950,
+    "period_end": 2024,
+    "movement_type": "Ethnic German resettlement, post-Soviet migration, asylum, and skilled mobility",
+    "summary": "Migration from Russia to Germany includes ethnic German resettlement from the Soviet Union and post-Soviet states, family migration, Jewish quota migration, asylum, and later education and skilled mobility. The corridor is shaped by Germany's postwar responsibility toward ethnic Germans, the collapse of the Soviet Union, integration policy, and changing geopolitical conditions.",
+    "drivers": [
+      "ethnic German resettlement",
+      "collapse of the Soviet Union",
+      "family networks",
+      "education and skilled mobility",
+      "political and geopolitical pressures"
+    ],
+    "policy_turning_points": [
+      "postwar German expellee and resettler policies",
+      "late Soviet and post-1991 migration opening",
+      "Aussiedler quota and integration reforms",
+      "post-2014 and post-2022 geopolitical tensions"
+    ],
+    "sources": [
+      "Migration Policy Institute Germany immigration profile",
+      "UC Davis Migration Dialogue Germany immigration history",
+      "IZA/EconStor research on ethnic German migration",
+      "UN DESA International Migrant Stock 2024"
+    ],
+    "confidence_score": 0.84
+  },
+  {
+    "id": "bgd-ind-partition-war-border",
+    "origin_iso3": "BGD",
+    "destination_iso3": "IND",
+    "title": "Bangladeshi migration to India",
+    "period_start": 1947,
+    "period_end": 2024,
+    "movement_type": "Partition, war, border, labor, and family migration",
+    "summary": "Migration from present-day Bangladesh to India is rooted in the 1947 Partition, the 1971 Bangladesh Liberation War, cross-border ethnic and family ties, labor mobility, environmental pressures, and contested border politics. The corridor remains politically sensitive, especially in Indian states bordering Bangladesh.",
+    "drivers": [
+      "Partition and communal displacement",
+      "1971 war and refugee movement",
+      "border proximity",
+      "family and ethnic networks",
+      "labor and environmental pressures"
+    ],
+    "policy_turning_points": [
+      "1947 Partition of British India",
+      "1971 Bangladesh Liberation War",
+      "India–Bangladesh border enforcement and fencing",
+      "citizenship and migration debates in Assam and neighboring states"
+    ],
+    "sources": [
+      "UK National Archives Bangladesh independence resources",
+      "Institute for Defence Studies and Analyses migration monograph",
+      "UN DESA International Migrant Stock 2024"
+    ],
+    "confidence_score": 0.78
+  }
+]

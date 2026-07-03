@@ -1,0 +1,233 @@
+[
+  {
+    "source_id": "undesa-ims-2024",
+    "name": "International Migrant Stock 2024",
+    "publisher": "United Nations DESA Population Division",
+    "url": "https://www.un.org/development/desa/pd/content/international-migrant-stock",
+    "source_type": "dataset",
+    "description": "UN DESA dataset used for bilateral international migrant stock estimates by origin, destination, sex, and year.",
+    "reliability_score": 0.98,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "UN DESA International Migrant Stock 2024",
+      "UN DESA IMS 2024",
+      "undesa_ims_2024"
+    ]
+  },
+  {
+    "source_id": "national-archives-chinese-exclusion-act",
+    "name": "Chinese Exclusion Act (1882)",
+    "publisher": "National Archives",
+    "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+    "source_type": "official",
+    "description": "Official National Archives milestone document page for the 1882 Chinese Exclusion Act.",
+    "reliability_score": 0.98,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "National Archives",
+      "National Archives: Chinese Exclusion Act",
+      "Chinese Exclusion Act - National Archives"
+    ]
+  },
+  {
+    "source_id": "state-department-chinese-immigration",
+    "name": "Chinese Immigration and the Chinese Exclusion Acts",
+    "publisher": "U.S. State Department Office of the Historian",
+    "url": "https://history.state.gov/milestones/1866-1898/chinese-immigration",
+    "source_type": "official",
+    "description": "Historical overview of Chinese immigration to the United States and exclusion-era policy.",
+    "reliability_score": 0.96,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "U.S. State Department Office of the Historian",
+      "State Department Chinese immigration"
+    ]
+  },
+  {
+    "source_id": "loc-bracero-program",
+    "name": "1942: Bracero Program",
+    "publisher": "Library of Congress",
+    "url": "https://guides.loc.gov/latinx-civil-rights/bracero-program",
+    "source_type": "official",
+    "description": "Library of Congress guide page on the Bracero Program and Mexican labor migration.",
+    "reliability_score": 0.96,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "Library of Congress Bracero Program",
+      "LOC Bracero Program",
+      "Bracero Program"
+    ]
+  },
+  {
+    "source_id": "mpi-us-temporary-worker-programs",
+    "name": "U.S. Temporary Worker Programs: Lessons Learned",
+    "publisher": "Migration Policy Institute",
+    "url": "https://www.migrationpolicy.org/article/us-temporary-worker-programs-lessons-learned",
+    "source_type": "secondary",
+    "description": "MPI analysis of U.S. temporary worker programs, including the Bracero Program.",
+    "reliability_score": 0.88,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "Migration Policy Institute",
+      "MPI Bracero Program"
+    ]
+  },
+  {
+    "source_id": "mpi-vietnamese-immigrants-us",
+    "name": "Vietnamese Immigrants in the United States",
+    "publisher": "Migration Policy Institute",
+    "url": "https://www.migrationpolicy.org/article/vietnamese-immigrants-united-states",
+    "source_type": "secondary",
+    "description": "MPI profile on Vietnamese immigrants in the United States.",
+    "reliability_score": 0.9,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "Migration Policy Institute Vietnamese immigrants profile",
+      "Vietnamese immigrants in the United States MPI"
+    ]
+  },
+  {
+    "source_id": "unhcr-turkiye-refugees-asylum-seekers",
+    "name": "Refugees and Asylum Seekers in Türkiye",
+    "publisher": "UNHCR Türkiye",
+    "url": "https://www.unhcr.org/tr/en/kime-yardim-ediyoruz/refugees-and-asylum-seekers-tuerkiye",
+    "source_type": "official",
+    "description": "UNHCR Türkiye page on refugees and asylum seekers, including Syrians under temporary protection.",
+    "reliability_score": 0.96,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "UNHCR Türkiye",
+      "UNHCR Turkey",
+      "UNHCR Türkiye refugees and asylum seekers"
+    ]
+  },
+  {
+    "source_id": "unhcr-turkiye-temporary-protection",
+    "name": "Temporary Protection in Türkiye",
+    "publisher": "UNHCR Help Türkiye",
+    "url": "https://help.unhcr.org/turkiye/information-for-syrians/temporary-protection-in-turkey/",
+    "source_type": "official",
+    "description": "UNHCR Help page explaining temporary protection for Syrians in Türkiye.",
+    "reliability_score": 0.95,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "Temporary protection framework for Syrians in Türkiye",
+      "UNHCR Türkiye temporary protection"
+    ]
+  },
+  {
+    "source_id": "unhcr-rohingya-emergency",
+    "name": "Rohingya Emergency",
+    "publisher": "UNHCR",
+    "url": "https://www.unhcr.org/us/emergencies/rohingya-emergency",
+    "source_type": "official",
+    "description": "UNHCR emergency page on Rohingya displacement to Bangladesh.",
+    "reliability_score": 0.97,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "UNHCR Rohingya Emergency",
+      "Rohingya emergency",
+      "UNHCR Rohingya"
+    ]
+  },
+  {
+    "source_id": "council-eu-ukraine-temporary-protection-2022",
+    "name": "Ukraine: Council introduces temporary protection",
+    "publisher": "Council of the European Union",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2022/03/04/ukraine-council-introduces-temporary-protection-for-persons-fleeing-the-war/",
+    "source_type": "official",
+    "description": "Council of the EU announcement activating temporary protection for people fleeing Ukraine in March 2022.",
+    "reliability_score": 0.97,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "EU Temporary Protection Directive activation",
+      "Council of the EU temporary protection Ukraine"
+    ]
+  },
+  {
+    "source_id": "r4v-platform",
+    "name": "R4V Inter-Agency Coordination Platform",
+    "publisher": "R4V",
+    "url": "https://www.r4v.info/en",
+    "source_type": "official",
+    "description": "Regional coordination platform for refugees and migrants from Venezuela.",
+    "reliability_score": 0.94,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "R4V Inter-Agency Coordination Platform",
+      "R4V",
+      "R4V Platform"
+    ]
+  },
+  {
+    "source_id": "migration-network-colombia-etpv",
+    "name": "Temporary Protection Statute for Venezuelan Migrants",
+    "publisher": "United Nations Network on Migration",
+    "url": "https://migrationnetwork.un.org/pledge/implementation-and-socialization-temporary-protection-statute-venezuelan-migrants-etpv",
+    "source_type": "official",
+    "description": "UN Network on Migration page describing Colombia's Temporary Protection Statute for Venezuelan migrants.",
+    "reliability_score": 0.92,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "IOM and UNHCR Colombia temporary protection announcement",
+      "Colombia Temporary Protection Status for Venezuelans",
+      "Colombia ETPV"
+    ]
+  },
+  {
+    "source_id": "mpi-uae-country-resource",
+    "name": "United Arab Emirates",
+    "publisher": "Migration Policy Institute",
+    "url": "https://www.migrationpolicy.org/country-resource/united-arab-emirates",
+    "source_type": "secondary",
+    "description": "MPI country resource page on the United Arab Emirates and its migrant workforce.",
+    "reliability_score": 0.87,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "Migration Policy Institute UAE country resource",
+      "United Arab Emirates MPI"
+    ]
+  },
+  {
+    "source_id": "mpi-india-country-resource",
+    "name": "India",
+    "publisher": "Migration Policy Institute",
+    "url": "https://www.migrationpolicy.org/country-resource/india",
+    "source_type": "secondary",
+    "description": "MPI country resource on India as a major origin of international migrants.",
+    "reliability_score": 0.88,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "Migration Policy Institute India profile",
+      "India MPI"
+    ]
+  },
+  {
+    "source_id": "mpi-cuban-immigrants-us-2021",
+    "name": "Cuban Immigrants in the United States",
+    "publisher": "Migration Policy Institute",
+    "url": "https://www.migrationpolicy.org/article/cuban-immigrants-united-states-2021",
+    "source_type": "secondary",
+    "description": "MPI profile on Cuban immigrants in the United States.",
+    "reliability_score": 0.88,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "Migration Policy Institute Cuban migration profile",
+      "Migration Policy Institute Cuba country resource"
+    ]
+  },
+  {
+    "source_id": "mpi-philippines-country-resource",
+    "name": "Philippines",
+    "publisher": "Migration Policy Institute",
+    "url": "https://www.migrationpolicy.org/country-resource/philippines",
+    "source_type": "secondary",
+    "description": "MPI country resource covering Filipino migration and diaspora patterns.",
+    "reliability_score": 0.88,
+    "accessed_at": "2026-07-03",
+    "aliases": [
+      "Migration Policy Institute Filipino immigrants profile",
+      "Philippines MPI"
+    ]
+  }
+]

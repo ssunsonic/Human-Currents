@@ -1,0 +1,23 @@
+# env
+.env
+.env.local
+.env.production
+.env*.local
+
+# next
+.next/
+out/
+
+# dependencies
+node_modules/
+
+# system
+.DS_Store
+
+# local generated packs/backups
+*.zip
+.hc_backups/
+.hc_installs/
+
+# optional raw data
+data/raw/
